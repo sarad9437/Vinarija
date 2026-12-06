@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: goudy old style;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: initial;
+    transition: .2s linear;
+  }
+  
+html{
+    font-size: 25px;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+  }
+  
+section {
+    padding: 2rem 9%;
+  }
+
+  header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    padding: 5px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 .3rem 1rem black;
+  }
+  
+  header .navbar a{
+    font-size: 1.1rem;
+    padding: 0 1.5rem;
+    color: black;
+    transition: 0.3s ease;
+  }
+  
+  header .navbar a:hover,
+  header .navbar a.active{
+    color: #b60a0a;
+  }
+  
+  header .navbar a.active::after,
+  header .navbar a:hover::after{
+    background: #b60a0a;
+    position: absolute;
+  }
+  
+  
+  header #toggler {
+    display: none;
+  }
+  
+  header .fa-bars{
+    font-size: 1.5rem;
+    color:black;
+    border-radius: .5rem;
+    padding: 1rem 1rem;
+    cursor: pointer;
+    border: 0.2rem solid #b60a0a;
+    display: none;
+  }
+  
+  header .fa-bars:hover,
+  header .fa-bars.active{
+    color: #b60a0a;
+  }
+
+#cart {
+  overflow-x: auto;
+}
+
+#cart table{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    white-space: nowrap;
+    margin-top: 120px;
+}
+
+#cart table img{
+    width: 90px;
+}
+
+#cart table td{
+  padding-bottom: 0%;
+}
+
+#cart table td:nth-child(1){
+    width: 100px;
+    text-align: center;
+
+}
+
+#cart table td:nth-child(2){
+    width: 150px;
+    text-align: center;
+}
+
+#cart table td:nth-child(3){
+    width: 250px;
+    text-align: center;
+}
+
+#cart table td:nth-child(4),
+#cart table td:nth-child(5),
+#cart table td:nth-child(6){
+    width: 150px;
+    text-align: center;
+    text-transform: initial;
+}
+
+
+#cart table td:nth-child(5) input{
+    width: 70px;
+    padding: 10px 5px 10px 15px;
+    border-style:groove;
+    border-color: black;
+}
+
+#cart table thead{
+  border: 1px solid black;
+  border-left:none;
+  border-right: none;
+}
+
+#cart table thead td{
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 20px;
+  padding: 18px 0;
+}
+
+#cart table tbody tr td{
+  padding-top: 15px;
+}
+
+#cart table tbody td {
+  font-size: 20px;
+}
+
+#cart-add {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: right;
+}
+
+#subtotal {
+  width: 50%;
+  margin-bottom: 30px;
+  border: 1px solid #b60a0a;
+  padding: 30px;
+}
+
+#subtotal table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+#subtotal table td{
+  width: 50%;
+  border: 1px solid #b60a0a;
+  padding: 10px;
+  font-size: 20px;
+}
+
+#subtotal h3 {
+  padding-bottom: 15px;
+}
+
+#subtotal button {
+  float: right;
+  background-color: black;
+  color: #fff;
+  padding: 12px 20px;
+  font-size: 20px;
+  cursor: pointer; 
+}
+
+#subtotal button:hover{
+  background: #b60a0a;
+}
+
+
+  @media (max-width:991px) {
+    html{
+      font-size: 20px;
+    }
+    header {
+      padding: 2rem;
+    }
+    section{
+      padding: 2rem;
+    }
+    .home{
+      background-position: left;
+    }
+  
+  }
+  
+  @media (max-width:768px) {
+    header .fa-bars{
+      display: block;
+    }
+  
+    header .navbar{
+      position: absolute;
+      top: 100%; left: 0; right: 0;
+      background: #b60a0a;
+      border-top: .1rem solid black;
+      clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    }
+  
+    header #toggler:checked ~ .navbar{
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+    }
+  
+    header .navbar a{
+      margin: 1.5rem;
+      padding: 1rem;
+      background: #fff;
+      border: 5px solid black;
+      display: block;
+    }
+  
+    .home .content h3{
+      font-size: 5rem;
+    }
+  
+    .home .content span{
+      font-size: 2.5rem;
+    }
+  }
+  
+  @media (max-width:450px) {
+    html{
+      font-size: 18px;
+    }
+  }

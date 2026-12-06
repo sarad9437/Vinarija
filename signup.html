@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinarija&#9829;</title>
+    <link rel="stylesheet" href="signup.style.css">
+    <script src="https://kit.fontawesome.com/18751d1d3e.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+  <script src="signup.script.js"></script>
+
+  <header>
+    <input type="checkbox" name="" id="toggler">
+    <label for="toggler" class="fas fa-bars"></label>
+    
+    <a href="#" class="logo"><img src="Slike/logo.png" width="450" height="100"></a>
+    
+      <nav class="navbar">
+          <a href="home.html">Početna</a>
+          <a href="products.html">Vina</a>
+          <a class="active" href="signup.html"><i class="fa-solid fa-user-tie"></i></a>
+          <a href="cart.html"><i class="fa-solid fa-basket-shopping"></i></a>
+      </nav>
+    
+  </header>
+
+  <div class="wrapper">
+
+    <div class="title">
+      Registracija
+    </div>
+
+    <div class="form">
+
+      <div class="inputfield">
+        <label>Ime</label>
+        <input type="text" class="input">
+      </div>  
+
+      <div class="inputfield">
+        <label>Prezime</label>
+        <input type="text" class="input">
+      </div>  
+
+      <div class="inputfield">
+        <label>Šifra</label>
+        <input type="password" class="input">
+      </div>  
+
+      <div class="inputfield">
+        <label>Potvrdi šifru</label>
+        <input type="password" class="input">
+      </div> 
+
+      <div class="inputfield">
+        <label>Pol</label>
+
+        <div class="custom_select">
+
+        <select>
+            <option value="">Odaberi</option>
+            <option value="male">Muško</option>
+            <option value="female">Žensko</option>
+        </select>
+
+        </div>
+      </div> 
+
+    <div class="inputfield">
+      <label>Email adresa</label>
+      <input type="text" class="input">
+    </div> 
+
+    <div class="inputfield">
+      <label>Broj telefona</label>
+      <input type="text" class="input">
+    </div> 
+
+    <div class="inputfield">
+      <label>Adresa</label>
+      <textarea class="textarea"></textarea>
+    </div> 
+
+    <div class="inputfield" id="my_form">
+      <button type="submit" id="nextStep" class="btn" onclick="openPopup()">Registruj se</button>
+    </div>
+
+    
+    </div>
+  </div>
+  
+</body>

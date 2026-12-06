@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinarija&#9829;</title>
+    <link rel="stylesheet" href="cart.style.css">
+    <script src="https://kit.fontawesome.com/18751d1d3e.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <script src="cart.script.js"></script>
+
+<header>
+
+    <input type="checkbox" name="" id="toggler">
+    <label for="toggler" class="fas fa-bars"></label>
+
+    <a href="#" class="logo"><img src="Slike/logo.png" width="450" height="100"></a>
+
+    <nav class="navbar">
+        <a href="home.html">Početna</a>
+        <a href="products.html">Vina</a>
+        <a href="signup.html"><i class="fa-solid fa-user-tie"></i></a>
+        <a class="active" href="cart.html"><i class="fa-solid fa-basket-shopping"></i></a>
+    </nav>
+
+</header>
+
+<section id="cart" class="section-p1">
+    <table width="100%">
+
+        <thead>
+            <tr>
+                <td>UKLONI</td>
+                <td>SLIKA</td>
+                <td>PROIZVOD</td>
+                <td>CENA</td>
+                <td>KOLIČINA</td>
+                <td>UKUPNO</td>
+            </tr>
+        </thead>
+
+        <tbody>
+        
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Aleksandrija.jpg" alt=""></td>
+                <td>Aleksandrija</td>
+                <td class="jedinicna_cena">650,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Medveđa krv.jpg" alt=""></td>
+                <td>Medveđa krv</td>
+                <td class="jedinicna_cena">400,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Kratošija.jpg" alt=""></td>
+                <td>Kratošija</td>
+                <td class="jedinicna_cena">450,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Ždrebac.jpg" alt=""></td>
+                <td>Ždrebac</td>
+                <td class="jedinicna_cena">350,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Vranac.jpg" alt=""></td>
+                <td>Vranac</td>
+                <td class="jedinicna_cena">850,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Doja enigma.jpg" alt=""></td>
+                <td>Doja enigma</td>
+                <td class="jedinicna_cena">450,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Merlot.jpg" alt=""></td>
+                <td>Rubin merlot</td>
+                <td class="jedinicna_cena">550,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Ždrepčeva krv.jpg" alt=""></td>
+                <td>Ždrepčeva krv</td>
+                <td class="jedinicna_cena">450,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Aleksandrović.jpg" alt=""></td>
+                <td>Aleksandrović trijumf</td>
+                <td class="jedinicna_cena">2000,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Harizma.jpg" alt=""></td>
+                <td>Aleksandrović Harizma</td>
+                <td class="jedinicna_cena">1800,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Kardaš.jpg" alt=""></td>
+                <td>Aleksić Kardaš</td>
+                <td class="jedinicna_cena">650,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Colombard Chardonnay.jpg" alt=""></td>
+                <td>Chanet Colombard Chardonnay</td>
+                <td class="jedinicna_cena">600,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Doja Chardonnay.jpg" alt=""></td>
+                <td>Doja Chardonnay</td>
+                <td class="jedinicna_cena">1000,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Krstač.jpg" alt=""></td>
+                <td>Plantaže Krstač</td>
+                <td class="jedinicna_cena">350,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Smederevka.jpg" alt=""></td>
+                <td>Stobi Smederevka</td>
+                <td class="jedinicna_cena">350,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+            
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Graševina.jpg" alt=""></td>
+                <td>Rubin Graševina</td>
+                <td class="jedinicna_cena">2500,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Barbara.jpg" alt=""></td>
+                <td>Aleksić Barbara</td>
+                <td class="jedinicna_cena">1000,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Trijumf.jpg" alt=""></td>
+                <td>Aleksandović Trijumf</td>
+                <td class="jedinicna_cena">1500,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Ždrebac rose.jpg" alt=""></td>
+                <td>Ždrebac Rose</td>
+                <td class="jedinicna_cena">350,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Rubin rose.jpg" alt=""></td>
+                <td>Rubin Rose</td>
+                <td class="jedinicna_cena">350,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Kupinovo vino.jpg" alt=""></td>
+                <td>Kupinovo vino</td>
+                <td class="jedinicna_cena">550,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Vino od maline.jpg" alt=""></td>
+                <td>Vino od maline</td>
+                <td class="jedinicna_cena">550,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Sangria.jpg" alt=""></td>
+                <td>Sangria</td>
+                <td class="jedinicna_cena">350,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+
+            <tr>
+                <td style="cursor: pointer" onclick="SomeDeleteRowFunction(this)">x</td>
+                <td><img src="Slike/Sangria white.jpg" alt=""></td>
+                <td>Sangria white</td>
+                <td class="jedinicna_cena">400,00</td>
+                <td><input onchange="azurirajCenu(this)" type="number" value="0"></td>
+                <td class="ukupna_cena">0,00</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="cart-add" class="section-p1">
+    <div id="subtotal">
+
+        <h3>Ukupan iznos</h3>
+
+        <table>
+
+            <tr>
+                <td>Dostava</td>
+                <td>Besplatna</td>
+            </tr>
+
+            <tr>
+                <td>Ukupan iznos u dinarima</td>
+                <td class="total"><strong>0,00</strong></td>
+            </tr>
+            
+        </table>
+
+        <div class="container">
+            <button type="submit" id="nextStep" class="normal" onclick="openPopup()">Plati</button>
+        </div>
+    </div>
+
+</section>
+
+</body>
