@@ -6,14 +6,14 @@ function SomeDeleteRowFunction(input) {
 }
 
 function azurirajCenu(input) {
-    var kolicina = input.value;
-    if (parseInt(kolicina) < 0 ) {
+    var kolicina = parseInt(input.value) || 0;
+    if (kolicina < 0 ) {
         alert("Količina ne može biti manja od 0.");
         return false;
-    }    
+    }
     var row = input.parentNode.parentNode;
-    var cena = row.getElementsByClassName('jedinicna_cena')[0].getInnerHTML();
-    row.getElementsByClassName("ukupna_cena")[0].innerHTML = parseFloat(cena) * parseInt(kolicina);
+    var cena = row.getElementsByClassName('jedinicna_cena')[0].innerHTML;
+    row.getElementsByClassName("ukupna_cena")[0].innerHTML = parseFloat(cena) * kolicina;
     document.getElementsByClassName("total")[0].innerHTML = izracunaj_total()
 }
 
@@ -21,7 +21,7 @@ function izracunaj_total() {
     var elements = document.getElementsByClassName("ukupna_cena");
     total = 0
     for (let i = 0; i < elements.length; i++) {
-        total = total + parseFloat(elements[i].getInnerHTML());
+        total = total + parseFloat(elements[i].innerHTML);
     }
     return total;
 }
@@ -31,8 +31,10 @@ function popuni_cene() {
 
 function openPopup(){
     alert("Uspešno ste obavili kupovinu.");
-    popup.classList.add("open-popup");
-    }  
+    var popup = document.getElementById("popup");
+    if (popup) popup.classList.add("open-popup");
+    }
 function closePopup(){
-    popup.classList.remove("open-popup");
+    var popup = document.getElementById("popup");
+    if (popup) popup.classList.remove("open-popup");
 }
